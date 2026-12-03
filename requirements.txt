@@ -1,0 +1,7 @@
+orekit-jpype[jdk4py]>=13.1,<14
+numpy
+scipy
+pandas
+matplotlib
+plotly
+pytest
