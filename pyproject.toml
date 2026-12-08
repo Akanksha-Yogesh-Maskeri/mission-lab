@@ -13,4 +13,5 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "-p no:faulthandler"
 markers = ["orekit_data: needs the orekit-data package"]
